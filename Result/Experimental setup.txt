@@ -1,0 +1,19 @@
+Dataset:
+https://research.unsw.edu.au/projects/unsw-nb15-dataset
+
+Number of Data used:
+********************
+
+Data used:74000
+0-Normal
+1-Attack
+class 0-37000
+class 1-37000
+
+Learning Rate :
+***************
+Ghostnet:0.001
+
+
+
+
